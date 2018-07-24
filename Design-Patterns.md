@@ -49,15 +49,7 @@ so
 
 ![](https://github.com/fatiharaci/InterviewQuestions/blob/master/factory%20method.png?raw=true)
 
-### 3. Facade Pattern 
 
-* Facade is the indicator for what is available; point of entry
-* Facade is a wrapper class
-* Encapsulates a subsystem in order to hide the subsystem's complexity.
-
-**Step1**: Design The interface
-**Step2**: Implement the interface
-**Step3**: Create a facade class and wrap the classes that implement the interface
 
 ## B. Structural Patterns
 
@@ -75,6 +67,41 @@ so
 * Composition
 * Inheritance
 * Interface
+
+
+### 3. Facade Pattern 
+
+* Facade is the indicator for what is available; point of entry
+* Facade is a wrapper class
+* Encapsulates a subsystem in order to hide the subsystem's complexity.
+* Removes the need for client classes to manage a subsystem on their own: less coupling between subsystem and client classes.
+* Facade can also provide information hiding and seperation of concerns
+
+**Step1**: Design The interface
+
+**Step2**: Implement the interface
+
+**Step3**: Create a facade class and wrap the classes that implement the interface
+
+**Step4**: Use the facade class to hide the subsystem.
+
+### 4. Adapter Design Pattern 
+
+* Helps to connect two different systems in a common interface
+* Adapter Class between Client and Adaptee; adapter class is a wrapper class.
+* Adapter always wrap the adaptee and expose a target interface to the client
+* Clients request is converted to what adaptee is expecting.
+
+**Step1**: Design the target interface
+
+**Step2**: Implement the target interface with adapter class
+
+**Step3**: Send the request from request from the client to the adapter using the target interface
+
+
+
+
+
 
 
 ## C. Behavioral Patterns
