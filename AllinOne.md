@@ -11,15 +11,32 @@ In software engineering, a design pattern is a general repeatable solution to a 
 * Provides design words; which helps to describe problem better: Pattern Language (depends to application)
 
 
-# Gang of 4 Design Pattern Books
+# Gang of 4 Design Patterns
 * Elements of Reusable OO-SW - Gamma, Helm, Johnson and Vlissides (23 Patterns)
 
-## Creational Patterns
+## A. Creational Patterns
 * Defines how you handle creating a new object; instead of creating from scratch you just clone the existing.
 * For example JS does not have classes instead you clone objects to enhance usage which called prototypes.
 * In java and C# classes 
 
-## Structural Patterns
+### 1. Singleton Pattern
+* One of the simplest patters ever
+* Using only object of a class
+* Single object is globally accesible
+* There is no way to create secondary class
+
+__constructor__
+
+_in Java is a block of code similar to a method that’s called when an instance of an object is created_
+* A constructor doesn’t have a return type.
+* The name of the constructor must be the same as the name of the class.
+* Unlike methods, constructors are not considered members of a class.
+* A constructor is called automatically when a new instance of an object is created.
+
+
+
+## B. Structural Patterns
+
 * Uses relationships and describes how perticular design goal is required.
 * Defines what is suitable with what.
 * Following critearia can be used to describe structural pattern
@@ -36,7 +53,8 @@ In software engineering, a design pattern is a general repeatable solution to a 
 * Interface
 
 
-## Behavioral Patterns
+## C. Behavioral Patterns
+
 * How objects distrubute work. 
 * Overall goal and each of the object's effect to it.
 
