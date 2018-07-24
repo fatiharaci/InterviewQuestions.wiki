@@ -38,17 +38,18 @@ so
 * Software Driver of app
 * Printing queue of your printer
 
-__constructor__
+### 2. Factory Method Pattern (Factory Object)
+* Create a factory object to cut out redundant code. This object is the core of this pattern. Allows you to create other objects
+* Concrete Instantiation is the logic behind (new keyword in java)
+* You can modify subclasses to edit your code
+* Client method does not change. If we require to change anything we just modify the subclasses
+* The subclasses inherits the origin object but each subclass has a special create object subclass.
+* There is always a concrete product; which can not be updated. There is also a concrete creator which requires a factoryMethod. This method has a unique create object pattern.
+* Factory Method Pattern is little bit different than Factory Object. Instead of using the factory object we specify a class.
 
-_in Java is a block of code similar to a method that’s called when an instance of an object is created_
-* A constructor doesn’t have a return type.
-* The name of the constructor must be the same as the name of the class.
-* Unlike methods, constructors are not considered members of a class.
-* A constructor is called automatically when a new instance of an object is created.
 
-__Lazy Creation__
+![](https://github.com/fatiharaci/InterviewQuestions/blob/master/factory%20method.png?raw=true)
 
-_Creation of an object when it is truly required.
 
 
 
@@ -76,6 +77,31 @@ _Creation of an object when it is truly required.
 * Overall goal and each of the object's effect to it.
 
 
+
+# KEY TERMS
+
+**CONSTRUCTOR**
+
+_in Java is a block of code similar to a method that’s called when an instance of an object is created_
+* A constructor doesn’t have a return type.
+* The name of the constructor must be the same as the name of the class.
+* Unlike methods, constructors are not considered members of a class.
+* A constructor is called automatically when a new instance of an object is created.
+
+**LAZY CREATION**
+
+_Creation of an object when it is truly required._
+
+**INSTANTIATION**
+
+_In the object-oriented programming language, Java, the object that you instantiate from a class is, confusingly enough, called a class instead of an object. In other words, using Java, you instantiate a class to create a specific class that is also an executable file you can run in a computer._
+
+
+
+
+**Abstract Classes**
+
+_Abstract classes are classes that contain one or more abstract methods. An abstract method is a method that is declared, but contains no implementation. Abstract classes may not be instantiated, and require subclasses to provide implementations for the abstract methods._
 
 
 
