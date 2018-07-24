@@ -47,10 +47,13 @@ so
 * There is always a concrete product; which can not be updated. There is also a concrete creator which requires a factoryMethod. This method has a unique create object pattern.
 * Factory Method Pattern is little bit different than Factory Object. Instead of using the factory object we specify a class.
 
-
 ![](https://github.com/fatiharaci/InterviewQuestions/blob/master/factory%20method.png?raw=true)
 
+### 3. Facade Pattern 
 
+* Facade is the indicator for what is available; point of entry
+* Facade is a wrapper class
+* Encapsulates a subsystem in order to hide the subsystem's complexity.
 
 
 ## B. Structural Patterns
