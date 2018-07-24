@@ -25,6 +25,19 @@ In software engineering, a design pattern is a general repeatable solution to a 
 * Single object is globally accesible
 * There is no way to create secondary class
 
+**How to do this?**
+
+If you use a Public Constructor any function can create a secondary object so it is no use.
+If you use a Private Constructor then it can only be accesible with in this class so again it is not acceible globally
+so
+* Declare a **private** class variable : so it can only be called inside the class
+* Declare a **public** instance so we can check if already an object; if there is return this if not create new one.
+
+**Examples**
+* Preferences of an app
+* Software Driver of app
+* Printing queue of your printer
+
 __constructor__
 
 _in Java is a block of code similar to a method that’s called when an instance of an object is created_
@@ -32,6 +45,10 @@ _in Java is a block of code similar to a method that’s called when an instance
 * The name of the constructor must be the same as the name of the class.
 * Unlike methods, constructors are not considered members of a class.
 * A constructor is called automatically when a new instance of an object is created.
+
+__Lazy Creation__
+
+_Creation of an object when it is truly required.
 
 
 
