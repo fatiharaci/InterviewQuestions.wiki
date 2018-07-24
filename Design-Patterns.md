@@ -55,6 +55,9 @@ so
 * Facade is a wrapper class
 * Encapsulates a subsystem in order to hide the subsystem's complexity.
 
+**Step1**: Design The interface
+**Step2**: Implement the interface
+**Step3**: Create a facade class and wrap the classes that implement the interface
 
 ## B. Structural Patterns
 
