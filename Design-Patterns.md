@@ -99,11 +99,20 @@ so
 **Step3**: Send the request from request from the client to the adapter using the target interface
 
 
+### 5. Composite Design Pattern 
 
+2 Rules:
+1. Compose nested structure of objects
+2. Deal with the classes of objects uniformly
 
+* A component interface that is a supertype for set of classes(polyformism)- Or Abstact Superclass
+* There are two classes: Composite & Leaf Class that implements component class
 
+![](https://github.com/fatiharaci/InterviewQuestions/blob/master/composite.png?raw=true)
 
+* A composite object can have another composite object (recursive composition)
 
+![](https://github.com/fatiharaci/InterviewQuestions/blob/master/tree.png?raw=true)
 ## C. Behavioral Patterns
 
 * How objects distrubute work. 
@@ -113,7 +122,7 @@ so
 
 # KEY TERMS
 
-**CONSTRUCTOR**
+### Constructor
 
 _in Java is a block of code similar to a method that’s called when an instance of an object is created_
 * A constructor doesn’t have a return type.
@@ -121,25 +130,27 @@ _in Java is a block of code similar to a method that’s called when an instance
 * Unlike methods, constructors are not considered members of a class.
 * A constructor is called automatically when a new instance of an object is created.
 
-**LAZY CREATION**
+### Lazy Creation
 
 _Creation of an object when it is truly required._
 
-**INSTANTIATION**
+### Instantiation
 
-_In the object-oriented programming language, Java, the object that you instantiate from a class is, confusingly enough, called a class instead of an object. In other words, using Java, you instantiate a class to create a specific class that is also an executable file you can run in a computer._
+_Creating and object from a class._
+
+### Polymorphism
+
+_The ability to interact with objects of different types in the same way. Usually
+achieved through inheritance or through interfaces in Java._
 
 
-
-
-**Abstract Classes**
-
+### Abstract Classes
 _Abstract classes are classes that contain one or more abstract methods. An abstract method is a method that is declared, but contains no implementation. Abstract classes may not be instantiated, and require subclasses to provide implementations for the abstract methods._
 
+### Abstract​ Superclass​
+_A class which must have subclasses in order to be instantiated._
 
 
-
-abstract​ ​superclass​ - a class which must have subclasses in order to be instantiated.
 Adapter​ ​pattern​ - a design pattern that connects two incompatible interfaces by fitting between
 them and providing a compatible interface to both.
 Agile​ ​development​ ​- a family of software development methodologies that encourage
@@ -228,8 +239,7 @@ Open/Closed​ ​principle​ ​-​ ​a design principle dictating that an o
 extension, but closed to modification.
 pattern​ ​language​ ​-​ ​a method of describing good design practices or patterns in a field of
 expertise.
-polymorphism​ ​-​ ​the ability to interact with objects of different types in the same way. Usually
-achieved through inheritance or through interfaces in Java.
+
 primitive​ ​obsession​ - a code smell/anti-pattern; inappropriate or extensive use of primitive data
 types.
 principle​ ​of​ ​least​ ​knowledge​ ​- a design principle stating that classes should know about and
