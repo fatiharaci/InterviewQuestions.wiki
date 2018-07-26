@@ -108,11 +108,68 @@ so
 * A component interface that is a supertype for set of classes(polyformism)- Or Abstact Superclass
 * There are two classes: Composite & Leaf Class that implements component class
 
+**The Pattern**
+
+1. Design the interface that defines the overall type
+2. Implement the composite class
+3. Implement the leaf class There isn't any components in leaf class.
+
 ![](https://github.com/fatiharaci/InterviewQuestions/blob/master/composite.png?raw=true)
 
 * A composite object can have another composite object (recursive composition)
 
 ![](https://github.com/fatiharaci/InterviewQuestions/blob/master/tree.png?raw=true)
+
+
+### 6. Proxy Pattern
+
+**Proxy Object** Simplified and Ligthweight version of an object
+
+3 Possible Use Cases
+
+1. Virtual Proxy
+2. Protection
+3. Remote Access
+
+* Proxy class must have the same interfaces with the RealSubject
+* Proxy and RealSubject are subtypes of Subject
+* Proxy classs knows about the RealSubject class as an instance.
+
+**Useful for**
+* To wrap the subject class
+* To have a polymorphic design that the client class can expect the same interface
+* Lightweight proxy to use resources better
+* Intelligent verification for requests.
+* Local representation of a distant system.
+
+### 7. Decorator Pattern
+
+* It is impossible to change a class during run time.
+* Decorator aggregates other types of components stack on top of each other
+* Concrete Component -> base class that we start from
+* It is commonly used design web pages which helps us to reduce number of classes we use.
+
+
+** How To **
+
+1. Design Component Interface
+2. Create base concrete class
+3. Implement the interface with abstract decorator class (we can add numereous number of functions)
+4. Inherit from the abstact decorator and implement the component with concrete decorator classes
+
+
+![](https://github.com/fatiharaci/InterviewQuestions/blob/master/webpageexample_decorator.png?raw=true)
+
+** Why Good **
+
+* Add any number of behaviours dynamically in runtime
+* Polymorphism is achieved by implementing single interface
+* Aggregation lets us stack objects
+* 1to1 relationship between objects
+* we can run through the line and combine different complexity.
+* More flexibility and robustness with low overhead.
+
+
 ## C. Behavioral Patterns
 
 * How objects distrubute work. 
@@ -149,6 +206,10 @@ _Abstract classes are classes that contain one or more abstract methods. An abst
 
 ### Abstract​ Superclass​
 _A class which must have subclasses in order to be instantiated._
+
+### Wrapper Class​
+In general, a wrapper class is any class which "wraps" or "encapsulates" the functionality of another class or component. These are useful by providing a level of abstraction from the implementation of the underlying class or component; for example, wrapper classes that wrap COM components can manage the process of invoking the COM component without bothering the calling code with it. They can also simplify the use of the underlying object by reducing the number interface points involved; frequently, this makes for more secure use of underlying components.
+
 
 
 Adapter​ ​pattern​ - a design pattern that connects two incompatible interfaces by fitting between
