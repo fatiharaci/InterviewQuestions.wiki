@@ -68,6 +68,15 @@ so
 * Inheritance
 * Interface
 
+**Plus (+)**
+The plus sign (+) signifies that the item on that line is available outside the class. Stated in a different way, the plus signs means that we can use these items to affect the state of the class object. The plus signs, therefore, denote Public elements of the class.
+
+**Minus (-)**
+If an entry is prefixed with a minus sign (-), it means that the item is available for use only within the class itself. The item is not visible or accessible outside of the class. The minus signs, therefore, mark the Private elements of a class.
+
+
+_**italic**_
+The given info is abstract  
 
 ### 3. Facade Pattern 
 
@@ -173,7 +182,45 @@ so
 ## C. Behavioral Patterns
 
 * How objects distrubute work. 
+* There is a common goal
 * Overall goal and each of the object's effect to it.
+
+
+### 7. Template Method
+
+* a public template method and abstract methods in the superclass.
+* It is useful when two similar classes exists
+* Generalization and Inheritance
+* Rather than changing 2 similar classes you create a super class in middle. And generilaze code. Then you decide what to do in each.
+
+
+### 8. Chain of Responsibility 
+
+* Series of handler objects that act together
+* Each (Filter)handler try its chance to process it's request
+* Exception handler in Java is designed that way
+* Each Filter class should handle rules in similar fashion (take-try-pass on) (Template Design Pattern Can be Used to avoid problems)
+
+### 9. State Pattern 
+
+* At run time the if state changes
+* we design classes depending of the states of the sw
+* Behaviour of the object depending of the state.
+
+### 10. Command Pattern 
+
+* Encapsulates the request as an object of its own.
+
+![](https://github.com/fatiharaci/InterviewQuestions/blob/master/senderreceiver.png?raw=true)
+
+* There is a invoker object that request the correct object.
+* Useful for queuing elements.
+* Undo/Redo is really suitable
+* Each command object has following methods: execeute-unexecute-isrevesible
+* Allows us to work with commands as objects
+* Can be used to distinguish UI from functionality. So UI will only deal with UI elements not  more
+
+### 10. Mediator Pattern 
 
 
 
