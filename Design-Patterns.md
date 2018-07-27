@@ -49,6 +49,8 @@ so
 
 ![](https://github.com/fatiharaci/InterviewQuestions/blob/master/factory%20method.png?raw=true)
 
+* This could be useful when we change the DB of an application. So with little code we can manage the new DB
+
 ### 3. Builder Pattern
 * Used in cases where you have many parameters.
 * It helps to solve immutability problem by using its constructor elsewhere.
