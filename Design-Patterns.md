@@ -49,6 +49,9 @@ so
 
 ![](https://github.com/fatiharaci/InterviewQuestions/blob/master/factory%20method.png?raw=true)
 
+### 3. Builder Pattern
+* Used in cases where you have many parameters.
+* It helps to solve immutability problem by using its constructor elsewhere.
 
 
 ## B. Structural Patterns
