@@ -37,11 +37,11 @@ Bir Class'ı alıp içindeki tüm methodları tek tek test etmek.
 * Dynamic variables : When instance of the class is created, each object has its own copy of dynamic variables. Values of this variables will be different for each object, 
 * Static variable : These are class level variables. The value of these variables will be shared among all the objects of the class. When one of the object changes its value that will be the latest value available for other objects.
 
-**Advantages**
+**Advantages of Static**
 * It is explicitly known what to use with a variable
 * Easy to debug
 
-**Disadvantages**
+**Disadvantages of Dynamic**
 * Cost of the time to allocate memory
 *  Dynamic typed languages are hard to debug
 
