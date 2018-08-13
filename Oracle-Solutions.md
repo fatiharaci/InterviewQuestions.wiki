@@ -40,3 +40,9 @@ https://www.oracle.com/technetwork/database/options/index.html
 ### Oracle Exalogic Elastic Cloud
 
 
+# Oracle Engineered Systems
+Oracle engineered systems take infrastructure optimization to the next level. They’re architected, integrated, tested, and optimized to work together. What’s more, they’re coengineered with Oracle software for a level of cloud-ready integration and Oracle Database performance that generic systems cannot match.
+
+
+
+Oracle Exadata and Oracle Exalogic are the perfect combination.
