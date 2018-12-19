@@ -15,6 +15,7 @@ C versions
 Multiple Inheritance is a feature of C++ where a class can inherit from more than one classes.
 The constructors of inherited classes are called in the same order in which they are inherited. For example, in the following program, B’s constructor is called before A’s constructor.
 
+https://www.geeksforgeeks.org/multiple-inheritance-in-c/
 
 `#include<iostream> `
 `using namespace std; `
@@ -47,7 +48,7 @@ _B's constructor called_
 _A's constructor called_
 _C's constructor called_
 
-https://www.geeksforgeeks.org/multiple-inheritance-in-c/
+
 
 * In multiple inheritance class order is the key
 * Multiple Inheritance could cause a problem called **The Diamond Problem** which causes to call constructor and destructor more than 1
