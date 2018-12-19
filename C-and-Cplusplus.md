@@ -1,6 +1,8 @@
+
+## C++ versions
+
 It now supports lambda expressions, automatic type deduction of objects, uniform initialization syntax, delegating constructors, deleted and defaulted function declarations, nullptr, and most importantly, rvalue references — a feature that augurs a paradigm shift in how one conceives and handles objects.
 
-C versions
 
 
 | Version| ISO / COMMENT   |
@@ -10,6 +12,8 @@ C versions
 | C++11 C++0x| ISO/IEC 14882:2011|  
 | C++14 C++1y | ISO/IEC 14882:2014 | 
 | C++17, C++1z |  ISO/IEC 14882: 2017 | 
+
+## Key Topics
 
 ### Multiple Inheritance in C++
 Multiple Inheritance is a feature of C++ where a class can inherit from more than one classes.
@@ -54,3 +58,16 @@ _C's constructor called_
 * Multiple Inheritance could cause a problem called **The Diamond Problem** which causes to call constructor and destructor more than 1
 * Solution to that problem is to use **virtual** keyword this prevents to call constructor more than one time
 * However virtual results to have default constructor of an object in order to call parameterized constructor you need to call it inside the class that uses multiple inhertance (Normally without virtual keyword this approach is not correct!)
+
+
+## Key Interview Questions
+
+### 1. What’s the difference between a pointer and a reference?
+
+Pointer could be NULL while reference must be alias for some object; pointer can be reassigned to point to other objects, while reference must always be the alias for the same object.
+
+### 1. 
+### 1. 
+### 1. 
+### 1. 
+### 1. 
